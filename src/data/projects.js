@@ -26,7 +26,7 @@ export const projects = [
       "Ask questions about a lecture PDF and get answers with page citations, or a “not in the document” instead of a guess.",
     year: "2026",
     role: "Individual",
-    stack: ["React", "TypeScript", "Flask", "Python", "PostgreSQL", "Ollama", "Docker"],
+    stack: ["React", "TypeScript", "Flask", "Python", "PostgreSQL", "Claude API", "Ollama", "Docker"],
     code: "https://github.com/izzulhbz/PDFLens",
     details: [
       "PDFLens is a retrieval-augmented generation (RAG) app that runs entirely on users' own machine with Docker Compose. Upload a PDF and it becomes a chat: users get a structured summary first, with charts of any numbers in it, then users can ask questions. Every answer cites its pages, and clicking a citation shows the passage it came from. If the answer isn't in the document, it says so.",
