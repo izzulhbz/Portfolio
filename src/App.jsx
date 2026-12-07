@@ -1,32 +1,11 @@
 import { motion, MotionConfig, useScroll } from 'framer-motion';
-import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
 import { ArrowUpRight, Mail, Github, Linkedin, Instagram } from "lucide-react";
 import Hero from "@/components/Hero";
+import ProjectSlider from "@/components/projects/ProjectSlider";
+import { projects } from "@/data/projects";
 import './index.css';
 
 const EASE = [0.22, 1, 0.36, 1];
-
-const projects = [
-  // {
-  //   title: "Smart Home Dashboard",
-  //   description: "IoT dashboard built with MQTT, React & Tailwind.",
-  //   link: "https://github.com/yourname/smarthome-dashboard",
-  //   image: "https://source.unsplash.com/random/800x600?smart-home",
-  // },
-  // {
-  //   title: "Algorithm Visualizer",
-  //   description: "Interactive DSA visualizations using React + D3.",
-  //   link: "https://github.com/yourname/algovis",
-  //   image: "https://source.unsplash.com/random/800x600?algorithm",
-  // },
-  // {
-  //   title: "Portfolio Website",
-  //   description: "The site you’re looking at right now — built with React & Tailwind.",
-  //   link: "https://github.com/yourname/portfolio",
-  //   image: "https://source.unsplash.com/random/800x600?code",
-  // },
-];
 
 const facts = [
   ["Based in", "Singapore"],
@@ -71,7 +50,7 @@ function Section({ id, index, label, children }) {
             <span className="text-primary">{index}</span> / {label}
           </h3>
         </Reveal>
-        <div className="md:col-span-9">{children}</div>
+        <div className="min-w-0 md:col-span-9">{children}</div>
       </div>
     </section>
   );
@@ -133,43 +112,22 @@ export default function App() {
 
         {/* PROJECTS */}
         <Section id="projects" index="02" label="Projects">
-          <Reveal>
-            <div className="border border-dashed border-ink/25 px-6 py-16 md:py-24 text-center">
-              <p className="text-2xl md:text-4xl font-medium tracking-[-0.02em]">
-                Still under construction<span className="text-primary">.</span>
-              </p>
-              <p className="mt-4 font-mono text-xs uppercase tracking-[0.14em] text-ink/50">
-                Come back soon to see what I’m working on
-              </p>
-            </div>
-          </Reveal>
-          {/* <div className="max-w-6xl mx-auto px-6">
-            <h3 className="text-3xl font-semibold mb-12 text-center">Projects</h3>
-            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
-              {projects.map((project, idx) => (
-                <motion.div
-                  key={project.title}
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.4, delay: idx * 0.1 }}
-                >
-                  <Card className="rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
-                    <img src={project.image} alt={project.title} className="w-full h-40 object-cover" />
-                    <CardContent className="p-6 flex flex-col gap-4">
-                      <h4 className="text-xl font-bold">{project.title}</h4>
-                      <p className="text-sm text-gray-600 flex-1">{project.description}</p>
-                      <Button variant="outline" asChild>
-                        <a href={project.link} target="_blank" rel="noopener noreferrer">
-                          View Repo
-                        </a>
-                      </Button>
-                    </CardContent>
-                  </Card>
-                </motion.div>
-              ))}
-            </div>
-          </div> */}
+          {projects.length > 0 ? (
+            <Reveal>
+              <ProjectSlider projects={projects} />
+            </Reveal>
+          ) : (
+            <Reveal>
+              <div className="border border-dashed border-ink/25 px-6 py-16 md:py-24 text-center">
+                <p className="text-2xl md:text-4xl font-medium tracking-[-0.02em]">
+                  Still under construction<span className="text-primary">.</span>
+                </p>
+                <p className="mt-4 font-mono text-xs uppercase tracking-[0.14em] text-ink/50">
+                  Come back soon to see what I’m working on
+                </p>
+              </div>
+            </Reveal>
+          )}
         </Section>
 
         {/* CONTACT */}

@@ -232,8 +232,8 @@ export default function Hero() {
               className="w-40 sm:w-44 md:w-52 lg:w-60 cursor-grab touch-none select-none bg-white p-2.5 pb-0 border border-ink/10 shadow-[0_18px_40px_-18px_rgba(20,22,31,0.45)]"
             >
               <img
-                src="img/catto.jpg"
-                alt="A cat, standing in for Izzul"
+                src="img/catknifee.jpg"
+                alt="A cat, standing in"
                 draggable={false}
                 className="aspect-[4/5] w-full object-cover"
               />
