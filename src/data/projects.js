@@ -43,6 +43,7 @@ export const projects = [
     role: "Individual",
     stack: ["React", "TypeScript", "Django", "Python", "MySQL", "Docker"],
     code: "https://github.com/izzulhbz/BitStock",
+    live: "https://bitstock.izzulhbz.com",
     details: [
       "BitStock is the backend and web store for a made-up computer parts shop in Singapore. Customers browse and filter parts by spec, check out, and track their order. Warehouse staff get a console for stock, restocking and suppliers.",
       "The Django backend is split into two modules that only talk through defined contracts. Inventory covers the catalogue, stock levels, receiving goods, suppliers and purchase orders. Orders covers checkout, pick lists, packing, courier booking, notifications, and returns and refunds. Stock is reserved at checkout, and cancelling an order passes its stock straight to any back-ordered customer.",
