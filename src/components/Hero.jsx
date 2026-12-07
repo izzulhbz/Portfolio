@@ -251,7 +251,7 @@ export default function Hero() {
         >
           <div className="max-w-md">
             <p className="text-base md:text-lg leading-relaxed text-ink/75">
-              Third-year Software Engineering student at the Singapore Institute
+              Third-year Software Engineering student at Singapore Institute
               of Technology, into full-stack development.
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
