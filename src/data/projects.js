@@ -61,7 +61,7 @@ export const projects = [
     private: "Course project",
     details: [
       "Built for a Secure Software Design module. Job seekers get a match percentage for each listing based on their interests, education, skills and certifications, plus a list of what they're missing. Employers post jobs and manage applicants, and admins moderate users and listings. Security was the focus: JWTs in httpOnly cookies, role-based access, CSRF protection, bcrypt, rate limiting and checked file uploads.",
-      "I built most of the frontend: the app shell and routing with route guards for each role, the job list and job detail pages, the career helpbot's interface, and the employer and admin pages. I also set up the deployment, a GitHub Actions workflow that updates the app on an AWS EC2 server with Docker Compose on every push to main.",
+      "I built the job seeker side of the app, frontend and backend: browsing and filtering jobs, the job detail page with the match analysis and missing skills, tracking applications, the profile with resume upload, and the career helpbot. I also set up the deployment, a GitHub Actions workflow that updates the app on an AWS EC2 server with Docker Compose on every push to main.",
     ],
   },
   {
